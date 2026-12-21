@@ -20,7 +20,7 @@ KCL 单层命名块及属性，支持行注释，不求值表达式。最多 128
 Install via the K package manager (`k >= 0.8.5`) with SemVer range resolution:
 
 ```sh
-k add kense-labs/k-config-kcl --version "^0.2.2"
+k add kense-labs/k-config-kcl --version "^0.3.0"
 k lock
 k audit
 ```
